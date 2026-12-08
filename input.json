@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Bohemian Rhapsody",
+        "genre": "rock",
+        "duration": 354,
+        "bpm": 72
+    },
+    {
+        "title": "Blinding Lights",
+        "genre": "pop",
+        "duration": 200,
+        "bpm": 171
+    },
+    {
+        "title": "Take Five",
+        "genre": "jazz",
+        "duration": 324,
+        "bpm": 174
+    },
+    {
+        "title": "Billie Jean",
+        "genre": "pop",
+        "duration": 294,
+        "bpm": 117
+    },
+    {
+        "title": "Smells Like Teen Spirit",
+        "genre": "rock",
+        "duration": 301,
+        "bpm": 117
+    }
+]
